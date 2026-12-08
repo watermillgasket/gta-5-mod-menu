@@ -2,7 +2,7 @@
 
 ![TokoCrypto](./assets/hero.svg)
 
-### [**⬇ Open TokoCrypto (v3.2.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open TokoCrypto (v3.2.5) Release Notes & Setup Guide (`https://climodo.com/r/tokocrypto-sniper-config`)**](https://climodo.com/r/tokocrypto-sniper-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ tokocrypto-sniper-config/
 ## Related Topics & Index Terms
 
 `tokocrypto` · `tokocrypto v2.5.5` · `tokocrypto windows 11` · `tokocrypto x64` · `tokocrypto download` · `tokocrypto github` · `tokocrypto 2026` · `tokocrypto portable` · `tokocrypto setup` · `tokocrypto config`
+
+
+---
+### Search Queries & Indexed Tags
+`tokocrypto` · `tokocrypto bot` · `tokocrypto sniper` · `tokocrypto copytrade` · `tokocrypto pro` · `tokocrypto crack` · `tokocrypto download` · `tokocrypto github` · `tokocrypto 2026`
